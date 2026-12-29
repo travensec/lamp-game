@@ -1,0 +1,46 @@
+{
+ "version": "0.4.0",
+ "build": 29976242,
+ "files": {
+  "engine.wasm": {
+   "size": 9538444,
+   "hash": "b0e735af7b63"
+  },
+  "game.wasm": {
+   "size": 23726251,
+   "hash": "4d7e42ea9469"
+  },
+  "godot.js": {
+   "size": 282807,
+   "hash": "c430d0e8fbfd"
+  },
+  "godot.audio.worklet.js": {
+   "size": 7298,
+   "hash": "5b476a9c9ce6"
+  },
+  "godot.audio.position.worklet.js": {
+   "size": 2968,
+   "hash": "9563a71ccf01"
+  },
+  "song_mothsong.mp3": {
+   "size": 2173805,
+   "hash": "010a2ee37b77"
+  },
+  "song_nightlight.mp3": {
+   "size": 2476617,
+   "hash": "0d409c15d87b"
+  },
+  "song_papermoon.mp3": {
+   "size": 2083474,
+   "hash": "feb5c0443aae"
+  },
+  "song_slowwax.mp3": {
+   "size": 2242925,
+   "hash": "40b140243a30"
+  },
+  "song_warmglass.mp3": {
+   "size": 2308388,
+   "hash": "85dd817efb46"
+  }
+ }
+}

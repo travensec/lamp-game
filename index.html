@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unnamed Lamp Game</title>
+<meta name="claude:search" content="A phone game about building lava lamps. You run a small lamp kiosk in the woods at night, pour wax and dye into lamps for animal customers, and keep your favorites in a glowing cave room.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Lamp Game">
+<meta name="theme-color" content="#120e22">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<style>
+:root { --night: #120e22; --box: #2a2150; --paper: #fdf1d8; --mute: #a89cc8; --coral: #ee5a41; --amber: #ffb22e; }
+* { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
+html, body { position: fixed; inset: 0; overflow: hidden; background: var(--night); color: var(--paper); overscroll-behavior: none;
+  touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; font: 600 16px/1.45 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+#safe { position: absolute; inset: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); display: flex; justify-content: center; align-items: center; }
+#foot { position: absolute; left: 0; right: 0; bottom: 0; height: env(safe-area-inset-bottom); background: #2b1a24; }
+canvas { display: block; outline: none; touch-action: none; }
+#front { position: absolute; inset: 0; z-index: 2; background: var(--night); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; padding: 24px; text-align: center; }
+#front img { width: min(66vw, 264px); image-rendering: pixelated; }
+#bar { width: min(66vw, 264px); height: 12px; background: #241c44; border-radius: 3px; overflow: hidden; }
+#bar i { display: block; height: 100%; width: 0; background: var(--amber); }
+#word { min-height: 1.5em; color: var(--mute); max-width: 300px; }
+#add { display: none; max-width: 320px; text-align: left; }
+#add ol { margin: 10px 0 20px; padding-left: 22px; }
+#add li { margin: 6px 0; }
+button { font: inherit; border: 0; border-radius: 4px; padding: 12px 18px; min-height: 46px; width: 100%; color: var(--paper); background: var(--box); }
+button.main { background: var(--coral); }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div id="safe"><canvas id="canvas" tabindex="0" aria-label="Unnamed Lamp Game"></canvas></div>
+<div id="foot" hidden></div>
+<div id="front">
+  <img src="logo.png" alt="Unnamed Lamp Game">
+  <div id="bar"><i></i></div>
+  <p id="word" role="status"></p>
+  <div id="add">
+    <p>Put the game on your phone:</p>
+    <ol><li>Tap the Share button in Safari.</li><li>Tap Add to Home Screen.</li><li>Open Lamp Game from its new icon.</li></ol>
+    <button id="here">Play here for now</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
