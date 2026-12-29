@@ -10,7 +10,7 @@ self.addEventListener('fetch', (e) => {
   e.respondWith((async () => {
     if (shell) {
       const c = await caches.open(PAGE), key = e.request.mode === 'navigate' ? './' : n;
-      try { const r = await late(fetch(e.request, e.request.mode === 'navigate' ? {} : { cache: 'no-cache' }), 4000); if (r.ok) c.put(key, r.clone()); return r; }
+      try { const r = await late(fetch(e.request, e.request.mode === 'navigate' ? {} : { cache: 'no-cache' }), 4000); if (!r.ok) throw r.status; c.put(key, r.clone()); return r; }     // a closed site gives 404: then use the page on the phone
       catch { return (await c.match(key)) || fetch(e.request); }
     }
     const all = (await caches.keys()).filter((k) => k.startsWith(NAME)).sort((a, b) => b.slice(5) - a.slice(5));
